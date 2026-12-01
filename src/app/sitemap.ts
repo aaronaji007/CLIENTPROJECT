@@ -11,8 +11,7 @@ export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base =
-    process.env.NEXT_PUBLIC_SITE_URL ||
-    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://medycare.example");
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.medycaretourism.com";
 
   let specSlugs = fallbackSpecialties.map((s) => s.slug);
   let pkgSlugs = fallbackPackages.map((p) => p.slug);

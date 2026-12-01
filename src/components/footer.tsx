@@ -25,12 +25,12 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-5 py-14">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2 space-y-3">
-            <div className="inline-block rounded-xl bg-white/95 dark:bg-[#1a201c] px-3 py-2 shadow-sm border border-[#f4efe2]/15">
+            <div className="inline-block py-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/medycare-logo.png"
+                src="/images/medycare-logo-dark.png"
                 alt={site.brandName || "MedyCare 2₹ism"}
-                className="h-9 w-auto object-contain"
+                className="h-9 sm:h-10 w-auto object-contain"
               />
             </div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-signal font-semibold">

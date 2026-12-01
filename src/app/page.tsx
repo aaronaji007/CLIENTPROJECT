@@ -350,19 +350,19 @@ export default async function Home() {
       {/* CONSULT */}
       <section id="consult" className="mx-auto max-w-6xl px-6 pb-20 sm:pb-24">
         <AnimatedContent distance={70}>
-          <Card className="overflow-hidden rounded-3xl border border-line bg-[#18231c] dark:bg-[#121614] text-paper dark:text-ink">
+          <Card className="overflow-hidden rounded-3xl border border-line bg-[#18231c] dark:bg-[#121614] text-[#f4efe2]">
             <CardContent className="grid gap-8 p-8 md:grid-cols-2 md:p-12">
               <div>
                 <Eyebrow>Your first step</Eyebrow>
-                <h2 className="mt-3 font-display text-3xl font-medium text-paper dark:text-ink sm:text-4xl">
+                <h2 className="mt-3 font-display text-3xl font-medium text-[#f4efe2] sm:text-4xl">
                   Tell us what you need
                 </h2>
-                <p className="mt-4 text-paper/70 dark:text-ink/75">
+                <p className="mt-4 text-[#f4efe2]/75">
                   A short, confidential form. No commitment, no sales call — a
                   clinical lead replies with a realistic clinical pathway and
                   next steps.
                 </p>
-                <div className="mt-8 flex flex-col gap-3 font-mono text-xs uppercase tracking-wider text-paper/80 dark:text-ink/80">
+                <div className="mt-8 flex flex-col gap-3 font-mono text-xs uppercase tracking-wider text-[#f4efe2]/85">
                   <div className="flex items-center gap-2">
                     <span className="h-1.5 w-1.5 rounded-full bg-signal" />
                     Board-certified clinical lead assigned to your case
@@ -378,7 +378,7 @@ export default async function Home() {
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-paper/10 dark:border-line bg-paper/5 dark:bg-white/5 p-6 backdrop-blur sm:p-8">
+              <div className="rounded-2xl border border-[#f4efe2]/15 bg-[#f4efe2]/5 p-6 backdrop-blur sm:p-8">
                 <ConsultBooking />
               </div>
             </CardContent>

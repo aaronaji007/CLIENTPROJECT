@@ -28,13 +28,22 @@ export function CookieBanner() {
     setShow(false);
   };
 
+  const decline = () => {
+    try {
+      localStorage.setItem("carte-clinique-cookie-consent", "declined");
+    } catch {
+      /* ignore */
+    }
+    setShow(false);
+  };
+
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-line bg-paper/95 p-4 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] backdrop-blur sm:bottom-4 sm:left-4 sm:right-auto sm:max-w-sm sm:rounded-lg sm:border sm:p-5">
       <div className="flex flex-col gap-4">
         <div>
-          <p className="font-display text-lg font-medium text-ink">Cookie Consent</p>
+          <p className="font-display text-lg font-medium text-ink">Privacy &amp; Cookies</p>
           <p className="mt-1 text-xs leading-relaxed text-ink/70">
-            We use cookies to improve your experience and measure site performance. No personal medical data is tracked.
+            We use privacy-friendly performance measurement and essential storage to remember your preferences. No personal medical data is tracked.
           </p>
         </div>
         <div className="flex gap-2">
@@ -45,7 +54,7 @@ export function CookieBanner() {
             Accept
           </button>
           <button
-            onClick={() => setShow(false)}
+            onClick={decline}
             className="flex-1 rounded-sm border border-ink/20 px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-ink"
           >
             Decline

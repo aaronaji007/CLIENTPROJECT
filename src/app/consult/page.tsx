@@ -3,7 +3,7 @@ import { ConsultBooking } from "@/components/consult-booking";
 import { Button } from "@/components/ui/button";
 
 export const metadata = {
-  title: "Plan your care — MedyCare 2₹ism",
+  title: "Plan your care",
   description:
     "Start a confidential care conversation with a MedyCare 2₹ism clinical lead.",
 };

@@ -34,12 +34,41 @@ const plex = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.medycaretourism.com",
+  ),
+  alternates: {
+    canonical: "./",
+  },
   title: {
     default: "MedyCare 2₹ism — MedicalCare Beyond Borders",
     template: "%s — MedyCare 2₹ism",
   },
   description:
     "MedyCare 2₹ism — MedicalCare Beyond Borders. A premier medical tourism and healthcare concierge connecting international patients with world-class accredited hospitals, top specialists, and seamless care coordination across borders.",
+  openGraph: {
+    type: "website",
+    siteName: "MedyCare 2₹ism",
+    title: "MedyCare 2₹ism — MedicalCare Beyond Borders",
+    description:
+      "Premier medical tourism and healthcare concierge connecting patients across Australia, India, and internationally with accredited hospitals and end-to-end care coordination.",
+    url: "https://www.medycaretourism.com",
+    images: [
+      {
+        url: "/images/medycare-logo-white.png",
+        width: 1200,
+        height: 630,
+        alt: "MedyCare 2₹ism — MedicalCare Beyond Borders",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MedyCare 2₹ism — MedicalCare Beyond Borders",
+    description:
+      "Coordinated international healthcare across Australia and India — vetted hospitals, board-certified specialists, and one dedicated case lead.",
+    images: ["/images/medycare-logo-white.png"],
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

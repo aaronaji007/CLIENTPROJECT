@@ -18,12 +18,20 @@ const nav = [
 
 export function Emblem({ className = "" }: { className?: string }) {
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src="/images/medycare-logo.png"
-      alt="MedyCare 2₹ism emblem"
-      className={`h-9 w-auto object-contain ${className}`}
-    />
+    <>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/medycare-logo.png"
+        alt="MedyCare 2₹ism emblem"
+        className={`h-9 w-auto object-contain dark:hidden ${className}`}
+      />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/medycare-logo-dark.png"
+        alt="MedyCare 2₹ism emblem"
+        className={`hidden h-9 w-auto object-contain dark:block ${className}`}
+      />
+    </>
   );
 }
 
@@ -40,7 +48,13 @@ export function Header() {
             <img
               src="/images/medycare-logo.png"
               alt="MedyCare 2₹ism"
-              className="h-8 sm:h-9 w-auto object-contain transition-transform group-hover:scale-[1.02]"
+              className="h-8 sm:h-9 w-auto object-contain transition-transform group-hover:scale-[1.02] dark:hidden"
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/medycare-logo-dark.png"
+              alt="MedyCare 2₹ism"
+              className="hidden h-8 sm:h-9 w-auto object-contain transition-transform group-hover:scale-[1.02] dark:block"
             />
             <span className="font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.18em] text-signal font-semibold leading-none">
               MedicalCare Beyond Borders

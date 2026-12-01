@@ -88,7 +88,7 @@ export function SiteSearch() {
               <input
                 ref={inputRef}
                 className="h-14 flex-1 bg-transparent px-4 py-2 text-ink placeholder:text-ink/50 focus:outline-none"
-                placeholder="Search specialties, packages..."
+                placeholder="Search surgeries, specialties, packages..."
                 value={query}
                 onChange={(e) => {
                   const v = e.target.value;
@@ -118,10 +118,12 @@ export function SiteSearch() {
                         <Link
                           href={r.href}
                           onClick={closeModal}
-                          className="flex items-center justify-between rounded-md p-3 hover:bg-paper-deep"
+                          className="flex items-center justify-between gap-3 rounded-md p-3 hover:bg-paper-deep"
                         >
-                          <span className="font-medium text-ink">{r.title}</span>
-                          <span className="text-xs uppercase tracking-wider text-ink/50">{r.type}</span>
+                          <span className="font-medium text-ink">{r.title}</span>{" "}
+                          <span className="shrink-0 rounded border border-line bg-paper-deep/60 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-ink/60">
+                            {r.type}
+                          </span>
                         </Link>
                       </li>
                     ))}

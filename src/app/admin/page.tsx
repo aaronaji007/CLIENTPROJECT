@@ -2048,7 +2048,7 @@ function FooterEditor() {
         <label className="block">
           <span className="font-mono text-[11px] uppercase text-ink/60">Concierge Email</span>
           <input
-            value={site.email ?? "concierge@medycare.com"}
+            value={site.email ?? "concierge@medycaretourism.com"}
             onChange={(e) => updateOverride("site", "global", "email", e.target.value)}
             className="mt-1 w-full rounded-sm border border-line bg-white/70 px-3 py-2 text-sm text-ink"
           />

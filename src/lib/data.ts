@@ -138,7 +138,7 @@ export const specialties: Specialty[] = [
     recovery: "Treatment schedules are built around your needs, with a shared record your home team can follow.",
     outcomes: "Verified clinical outcome metrics and board-certified specialist reviews are confirmed during your initial case review.",
     travelDays: "",
-    photo: "/images/essential.webp",
+    photo: "/media/hero.jpg",
   },
   {
     slug: "dental",
@@ -158,7 +158,7 @@ export const specialties: Specialty[] = [
     recovery: "Provisional restorations fitted before you leave, with remote check-ins through the integration period.",
     outcomes: "Verified clinical outcome metrics and board-certified specialist reviews are confirmed during your initial case review.",
     travelDays: "",
-    photo: "/images/tailored.webp",
+    photo: "/media/all-on-4-implants.jpg",
   },
   {
     slug: "ophthalmology",
@@ -178,7 +178,7 @@ export const specialties: Specialty[] = [
     recovery: "Most patients experience rapid visual recovery, with protective eyewear and scheduled remote follow-ups.",
     outcomes: "Verified clinical outcome metrics and board-certified specialist reviews are confirmed during your initial case review.",
     travelDays: "",
-    photo: "/images/serenity.webp",
+    photo: "/images/robotic.webp",
   },
 ];
 
@@ -238,7 +238,7 @@ export const packages: TravelPackage[] = [
       "Follow-up telemedicine",
     ],
     notes: "Coordinated joint-center program with hospital care, structured physiotherapy, and follow-up support.",
-    photo: "/images/royal.webp",
+    photo: "/media/hip-replacement.jpg",
   },
   {
     slug: "all-on-4-implants",
@@ -258,7 +258,7 @@ export const packages: TravelPackage[] = [
       "Integration-period check-ins",
     ],
     notes: "Full-arch implant rehabilitation coordinated with 3D diagnostics, provisional restoration, and remote check-ins.",
-    photo: "/images/tailored.webp",
+    photo: "/media/all-on-4-implants.jpg",
   },
   {
     slug: "ivf-cycle",
@@ -278,7 +278,7 @@ export const packages: TravelPackage[] = [
       "Continuous case manager coordination",
     ],
     notes: "Coordinated pacing for optimal ovarian stimulation, monitoring, and transfer scheduling.",
-    photo: "/images/serenity.webp",
+    photo: "/images/service-doctor.png",
   },
   {
     slug: "lasik-vision",
@@ -298,7 +298,7 @@ export const packages: TravelPackage[] = [
       "Remote aftercare",
     ],
     notes: "Refractive laser care coordinated with pre-operative screening, transfers, and remote follow-up.",
-    photo: "/images/essential.webp",
+    photo: "/images/robotic.webp",
   },
   {
     slug: "cataract-surgery",
@@ -318,7 +318,7 @@ export const packages: TravelPackage[] = [
       "Bilingual personal case coordinator",
     ],
     notes: "Priority scheduling at accredited ophthalmic centers with dedicated case coordination and post-operative reviews.",
-    photo: "/images/serenity.webp",
+    photo: "/images/robotic.webp",
   },
 ];
 

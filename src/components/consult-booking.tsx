@@ -4,14 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 
 type Slot = { utc: string; label: string };
 
-const SLOT_OFFSETS = [
-  { dayOffset: 1, hour: 9 },
-  { dayOffset: 1, hour: 15 },
-  { dayOffset: 2, hour: 10 },
-  { dayOffset: 3, hour: 14 },
-  { dayOffset: 4, hour: 8 },
-  { dayOffset: 5, hour: 16 },
-];
+const WEEKDAY_HOURS_UTC = [9, 14, 10, 15, 11, 16];
 
 export function ConsultBooking() {
   const [selected, setSelected] = useState<string | null>(null);
@@ -39,20 +32,50 @@ export function ConsultBooking() {
   const slots = useMemo<Slot[]>(() => {
     if (anchorMs === null) return [];
     const base = new Date(anchorMs);
-    return SLOT_OFFSETS.map((s) => {
-      const d = new Date(
-        Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate() + s.dayOffset, s.hour, 0, 0),
+    const generated: Slot[] = [];
+    let step = 1;
+    let slotIdx = 0;
+
+    // Pick two slots on the first upcoming business date, then one per subsequent business date.
+    while (generated.length < 6 && step < 21) {
+      const candidate = new Date(
+        Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate() + step),
       );
-      const label = new Intl.DateTimeFormat(undefined, {
-        weekday: "short",
-        month: "short",
-        day: "numeric",
-        hour: "numeric",
-        minute: "2-digit",
-        timeZone: tz || undefined,
-      }).format(d);
-      return { utc: d.toISOString(), label };
-    });
+      const dow = candidate.getUTCDay();
+      if (dow !== 0 && dow !== 6) {
+        const hoursForDate =
+          generated.length === 0
+            ? [WEEKDAY_HOURS_UTC[0], WEEKDAY_HOURS_UTC[1]]
+            : [WEEKDAY_HOURS_UTC[slotIdx % WEEKDAY_HOURS_UTC.length]];
+
+        for (const hr of hoursForDate) {
+          if (generated.length >= 6) break;
+          const d = new Date(
+            Date.UTC(
+              candidate.getUTCFullYear(),
+              candidate.getUTCMonth(),
+              candidate.getUTCDate(),
+              hr,
+              0,
+              0,
+            ),
+          );
+          const label = new Intl.DateTimeFormat(undefined, {
+            weekday: "short",
+            month: "short",
+            day: "numeric",
+            hour: "numeric",
+            minute: "2-digit",
+            timeZone: tz || undefined,
+          }).format(d);
+          generated.push({ utc: d.toISOString(), label });
+          slotIdx += 1;
+        }
+      }
+      step += 1;
+    }
+
+    return generated;
   }, [tz, anchorMs]);
 
   const pick = slots.find((s) => s.utc === selected);

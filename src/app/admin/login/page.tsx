@@ -25,7 +25,7 @@ export default function AdminLoginPage() {
       <div className="w-full max-w-sm">
         <div className="rounded-lg border border-line bg-paper p-8 shadow-panel">
           <div className="flex items-center gap-3">
-            <span className="grid h-12 w-12 place-items-center rounded-full border border-ink/20">
+            <span className="inline-flex shrink-0 items-center rounded-md border border-ink/15 bg-paper-deep/40 px-2.5 py-1.5">
               <Emblem />
             </span>
             <div>
@@ -56,7 +56,7 @@ export default function AdminLoginPage() {
                 onChange={(e) => setUsername(e.target.value)}
                 autoComplete="username"
                 placeholder="admin"
-                className="mt-1.5 w-full rounded-sm border border-line bg-white/50 px-3 py-2.5 text-sm text-ink outline-none focus:border-ink"
+                className="mt-1.5 w-full rounded-sm border border-line bg-white/50 dark:bg-paper-deep/60 px-3 py-2.5 text-sm text-ink outline-none focus:border-ink"
               />
             </label>
 
@@ -70,7 +70,7 @@ export default function AdminLoginPage() {
                 onChange={(e) => setPassword(e.target.value)}
                 autoComplete="current-password"
                 placeholder="••••••••"
-                className="mt-1.5 w-full rounded-sm border border-line bg-white/50 px-3 py-2.5 text-sm text-ink outline-none focus:border-ink"
+                className="mt-1.5 w-full rounded-sm border border-line bg-white/50 dark:bg-paper-deep/60 px-3 py-2.5 text-sm text-ink outline-none focus:border-ink"
               />
             </label>
 

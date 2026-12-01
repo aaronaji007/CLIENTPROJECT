@@ -70,7 +70,12 @@ export function Artwork({
             src={resolved}
             alt=""
             fill
-            sizes={kind === "hero" ? "(min-width: 1024px) 40vw" : "(min-width: 640px) 50vw, 100vw"}
+            priority={kind === "hero"}
+            sizes={
+              kind === "hero"
+                ? "(min-width: 1024px) 1024px, 100vw"
+                : "(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+            }
             className="object-cover"
           />
         )}
