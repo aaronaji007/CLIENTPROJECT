@@ -69,14 +69,6 @@ export const metadata: Metadata = {
       "Coordinated international healthcare across Australia and India — vetted hospitals, board-certified specialists, and one dedicated case lead.",
     images: ["/images/medycare-logo-white.png"],
   },
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/favicon.png", type: "image/png" },
-      { url: "/images/medycare-logo.png", type: "image/png" },
-    ],
-    apple: "/images/medycare-logo.png",
-  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
