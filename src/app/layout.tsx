@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     url: "https://www.medycaretourism.com",
     images: [
       {
-        url: "/images/medycare-logo-white.png",
+        url: "/images/medycare-social.png",
         width: 1200,
         height: 630,
         alt: "MedyCare 2₹ism — MedicalCare Beyond Borders",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     title: "MedyCare 2₹ism — MedicalCare Beyond Borders",
     description:
       "Coordinated international healthcare across Australia and India — vetted hospitals, board-certified specialists, and one dedicated case lead.",
-    images: ["/images/medycare-logo-white.png"],
+    images: ["/images/medycare-social.png"],
   },
 };
 
