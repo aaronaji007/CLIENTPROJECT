@@ -40,7 +40,13 @@ export function Header() {
             <img
               src="/images/medycare-logo.svg"
               alt="MedyCare 2₹ism"
-              className="h-8 w-auto rounded-sm object-contain transition-transform group-hover:scale-[1.02] dark:bg-white dark:p-1 sm:h-9"
+              className="h-8 w-auto object-contain transition-transform group-hover:scale-[1.02] dark:hidden sm:h-9"
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/medycare-logo-dark.svg"
+              alt="MedyCare 2₹ism"
+              className="hidden h-8 w-auto object-contain transition-transform group-hover:scale-[1.02] dark:block sm:h-9"
             />
             <span className="font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.18em] text-signal font-semibold leading-none">
               MedicalCare Beyond Borders

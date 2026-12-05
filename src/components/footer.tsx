@@ -28,9 +28,9 @@ export function Footer() {
             <div className="inline-block py-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/medycare-logo.svg"
+                src="/images/medycare-logo-dark.svg"
                 alt={site.brandName || "MedyCare 2₹ism"}
-                className="h-9 rounded-sm bg-white p-1 object-contain sm:h-10"
+                className="h-9 w-auto object-contain sm:h-10"
               />
             </div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-signal font-semibold">
