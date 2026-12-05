@@ -69,6 +69,10 @@ export const metadata: Metadata = {
       "Coordinated international healthcare across Australia and India — vetted hospitals, board-certified specialists, and one dedicated case lead.",
     images: ["/images/medycare-social.png"],
   },
+  appleWebApp: {
+    title: "MedyCare 2₹ism",
+    statusBarStyle: "default",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

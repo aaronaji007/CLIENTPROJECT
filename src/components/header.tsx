@@ -20,9 +20,9 @@ export function Emblem({ className = "" }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/images/medycare-logo.svg"
+      src="/images/medycare-initial.svg"
       alt="MedyCare 2₹ism emblem"
-      className={`h-9 w-auto object-contain dark:rounded-sm dark:bg-white dark:p-1 ${className}`}
+      className={`h-9 w-auto object-contain ${className}`}
     />
   );
 }
